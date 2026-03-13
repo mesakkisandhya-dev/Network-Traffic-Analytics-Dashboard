@@ -1,0 +1,27 @@
+Interactive Real-Time Network Traffic Analytics Dashboard
+
+This mini project implements an interactive real-time network traffic analytics dashboard using R Shiny. The application reads network packet data from a live CSV file and converts it into meaningful insights through data processing, anomaly detection, and visualization. The system helps in monitoring network activity and identifying unusual traffic patterns that may indicate security threats.
+
+The application performs several important functions:
+
+• Reads network packet data continuously from live_packets.csv to simulate real-time traffic monitoring.
+
+• Cleans the dataset by removing missing values, converting data types, and eliminating duplicate records.
+
+• Preprocesses packet data to create network flows based on source IP, destination IP, ports, protocol, and time window.
+
+• Extracts important flow features such as packet count, total bytes transferred, packet length statistics, and flow duration.
+
+• Applies Isolation Forest machine learning algorithm to detect abnormal traffic behavior and assign anomaly scores.
+
+• Classifies anomalies into categories such as High Packet Rate, High Throughput, Burst Attack, Port Scan, and New Threat.
+
+• Provides interactive visualizations including time-series plots, histograms, bar charts, and heatmaps for traffic analysis.
+
+• Displays anomalous network flows on an interactive Leaflet map to visualize potential threat connections.
+
+• Allows users to explore data using filters such as protocol type, anomaly category, and IP address search.
+
+• Supports adjustable refresh intervals and the ability to clear accumulated data for continuous monitoring.
+
+This project demonstrates how data analytics, visualization, and machine learning techniques can be used to build an effective real-time network monitoring system. The dashboard provides a simple interface for analyzing large volumes of network data and identifying potential cybersecurity threats efficiently.
